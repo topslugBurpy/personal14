@@ -67,7 +67,7 @@ export default function ProposalPage() {
 
           {/* Buttons */}
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center relative">
             <Button
               onClick={handleYes}
               className="bg-primary hover:bg-pink-700 text-white font-bold px-8 py-3 rounded-full transition-transform hover:scale-110"
@@ -81,8 +81,8 @@ export default function ProposalPage() {
               onMouseEnter={moveNoButton}
               className="bg-secondary hover:bg-pink-300 text-foreground font-bold px-6 py-3 rounded-full transition-all cursor-pointer"
               style={{ 
-                position: 'fixed',
-                transition: 'all 0.3s ease-out' 
+                position: 'relative',
+                transition: 'transform 0.3s ease-out' 
               }}
             >
               {noButtonText}
